@@ -135,6 +135,12 @@
                     "type" : "groupMarker"
                   },
                   {
+                    "path" : "\/documentation\/tcdigitalflyer\/flyerview\/configuration\/init(scrolltarget:)",
+                    "title" : "init(scrollTarget: ScrollTarget)",
+                    "type" : "init"
+                  },
+                  {
+                    "deprecated" : true,
                     "path" : "\/documentation\/tcdigitalflyer\/flyerview\/configuration\/init(showheader:headerheight:)",
                     "title" : "init(showHeader: Bool, headerHeight: CGFloat)",
                     "type" : "init"
@@ -144,11 +150,18 @@
                     "type" : "groupMarker"
                   },
                   {
+                    "deprecated" : true,
                     "path" : "\/documentation\/tcdigitalflyer\/flyerview\/configuration\/headerheight",
                     "title" : "let headerHeight: CGFloat",
                     "type" : "property"
                   },
                   {
+                    "path" : "\/documentation\/tcdigitalflyer\/flyerview\/configuration\/initialscrolltarget",
+                    "title" : "let initialScrollTarget: ScrollTarget",
+                    "type" : "property"
+                  },
+                  {
+                    "deprecated" : true,
                     "path" : "\/documentation\/tcdigitalflyer\/flyerview\/configuration\/showheader",
                     "title" : "let showHeader: Bool",
                     "type" : "property"
@@ -241,6 +254,27 @@
                 ],
                 "path" : "\/documentation\/tcdigitalflyer\/flyerview\/scrolldirection",
                 "title" : "FlyerView.ScrollDirection",
+                "type" : "enum"
+              },
+              {
+                "children" : [
+                  {
+                    "title" : "Enumeration Cases",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/tcdigitalflyer\/flyerview\/scrolltarget\/pageindex(_:)",
+                    "title" : "case pageIndex(UInt)",
+                    "type" : "case"
+                  },
+                  {
+                    "path" : "\/documentation\/tcdigitalflyer\/flyerview\/scrolltarget\/pagenumber(_:)",
+                    "title" : "case pageNumber(UInt)",
+                    "type" : "case"
+                  }
+                ],
+                "path" : "\/documentation\/tcdigitalflyer\/flyerview\/scrolltarget",
+                "title" : "FlyerView.ScrollTarget",
                 "type" : "enum"
               },
               {

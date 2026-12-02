@@ -2,11 +2,17 @@
 
 ## [3.x] - Unreleased
 
+## [3.6.0] - 2026-12-02
+
+### Added
+
+- Added `scrollTarget` configuration allowing scrolling to a page on Flyer load
+
 ## [3.5.0] - 2026-09-15
 
 ### Added
 
-- Support for API-driven, dynamic page inserts 
+- Support for API-driven, dynamic page inserts
 
 ### Fixed
 
